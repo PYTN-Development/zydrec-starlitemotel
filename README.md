@@ -1,0 +1,33 @@
+# Starlite Motel
+The Starlite Motel has been fully renovated, turning the abandoned property into a fresh and functional motel in the heart of East Vinewood. The motel includes 30 empty motel rooms where players have the freedom to furnish and customize each room to suit their own style and needs.
+
+# key features
+* 30 motel rooms for players to furnish however they'd like.
+* Full rework of the motel with proper LODs
+* Detailed exterior
+
+# Links - Coming soon
+* Showcase video
+* image album
+* [Documentation](https://docs.zydrec.com/zydrec-starlitemotel) for more information.
+* cfx post
+
+# installation
+This asset delivers 1 resource which includes the exterior & interior.
+
+* Download the repo as a ZIP by clicking the green button the top right (ignore this step if you have it through tebex)
+* extract the folders `zydrec-starlitemotel` into your resources folder
+* ensure the assets in your server.cfg
+```
+ensure zydrec-starlitemotel
+```
+Thats it!
+I would also suggest grabbing the mapdata [here](https://github.com/Zydrec/zydrec-mapdata) in order for doors & gates to function correctly and have audio.
+
+# support
+If you have any questions or need help installing the assets, visit our [discord](https://discord.gg/zhjdFVVAWG). You may also open an issue thing in the repo if that's what you prefer.
+
+# note
+This resource is designed to provide empty motel rooms, allowing players or server owners to furnish each room according to their own needs. Furniture and personal customization are not included.
+
+Additionally, this package is available for free through my [store](https://store.zydrec.com/) if you would prefer to have the resource linked to your Cfx.re Portal.
