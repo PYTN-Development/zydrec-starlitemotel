@@ -7,7 +7,7 @@ The Starlite Motel has been fully renovated, turning the abandoned property into
 * Detailed exterior
 
 # Links - Coming soon
-* Showcase video
+* [Showcase video](https://youtu.be/OEH7DJqFYw4)
 * image album
 * [Documentation](https://docs.zydrec.com/zydrec-starlitemotel) for more information.
 * cfx post
