@@ -3,7 +3,7 @@ games {'gta5'}
 this_is_a_map 'yes'
 
 author 'Zydrec' -- discord for support: https://discord.gg/zhjdFVVAWG
-version '1.0.1'
+version '1.0.2'
 description 'The Starlite motel located in East Vinewood'
 
 files {
