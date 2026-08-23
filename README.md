@@ -22,10 +22,17 @@ This asset delivers 1 resource which includes the exterior & interior.
 ensure zydrec-starlitemotel
 ```
 Thats it!
-I would also suggest grabbing the mapdata [here](https://github.com/Zydrec/zydrec-mapdata) in order for doors & gates to function correctly and have audio.
+I would also suggest grabbing the mapdata [here](https://github.com/Zydrec/zydrec-mapdata) in order for doors & gates to function correctly and have audio. Also ignore this if you got the package through Tebex, you'll have the mapdata in your portal already.
 
 # support
 If you have any questions or need help installing the assets, visit our [discord](https://discord.gg/zhjdFVVAWG). You may also open an issue thing in the repo if that's what you prefer.
+
+# Updates
+### 1.0.2
+* fixed door lighting issue.
+* Fixed room number 30 showing as 20.
+### 1.0.1
+* Fixed door collision where you would fall to the void.
 
 # note
 This resource is designed to provide empty motel rooms, allowing players or server owners to furnish each room according to their own needs. Furniture and personal customization are not included.
