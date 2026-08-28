@@ -10,7 +10,7 @@ The Starlite Motel has been fully renovated, turning the abandoned property into
 * [Showcase video](https://youtu.be/OEH7DJqFYw4)
 * [image album](https://ibb.co/album/6YDfZg)
 * [Documentation](https://docs.zydrec.com/zydrec-starlitemotel) for more information.
-* cfx post: coming soon
+* [cfx post](https://forum.cfx.re/t/free-starlite-motel/5423320)
 
 # installation
 This asset delivers 1 resource which includes the exterior & interior.
@@ -28,6 +28,11 @@ I would also suggest grabbing the mapdata [here](https://github.com/Zydrec/zydre
 If you have any questions or need help installing the assets, visit our [discord](https://discord.gg/zhjdFVVAWG). You may also open an issue thing in the repo if that's what you prefer.
 
 # Updates
+### 1.1.0
+ * added support for wall colors (no script included, you would have to implement your own). Read the [documentation](https://docs.zydrec.com/zydrec-starlitemotel/wall-colors) page for necessary information.
+ * fixed hedge clipping into palm tree.
+ * fixed grass sticking out too far.
+ * removed duplicated files.
 ### 1.0.2
 * fixed door lighting issue.
 * Fixed room number 30 showing as 20.
@@ -36,5 +41,7 @@ If you have any questions or need help installing the assets, visit our [discord
 
 # note
 This resource is designed to provide empty motel rooms, allowing players or server owners to furnish each room according to their own needs. Furniture and personal customization are not included.
+
+Thanks to [Epix1337](https://github.com/Epixx1337) for contributing to wall coloring support (update 1.1.0).
 
 Additionally, this package is available for free through my [store](https://store.zydrec.com/) if you would prefer to have the resource linked to your Cfx.re Portal.
