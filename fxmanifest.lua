@@ -12,8 +12,3 @@ files {
 
 data_file 'TIMECYCLEMOD_FILE' 'zydrec_starlitemotel_tc_list.xml'
 server_script 'version_check.lua'
-
-escrow_ignore {
-  'stream/**/*',
-  'version_check.lua'
-}
